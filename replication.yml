@@ -4,6 +4,7 @@ paper:
   journal: Sociological Methods & Research
   year: 2022
   authors: Philip Dawid, Macartan Humphreys, Monica Musio
+  source_repository: https://macartan.github.io/code/2022_markov.html
   dependencies:
   - ggplot2
 maintainer:
