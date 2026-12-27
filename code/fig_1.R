@@ -133,8 +133,7 @@ format_fig_1 <- function(object) {
     ggplot2::labs(
       y = "Probability of causation",
       x = "",
-      shape = "\u03C1",
-      colour = "\u03C1"
+      color = "\u03C1"
     ) +
     ggplot2::theme(legend.position = "bottom") +
     ggplot2::facet_grid(rho ~ tau, labeller = ggplot2::label_parsed) +
